@@ -1,8 +1,1 @@
-{
-  "name": "figsom",
-  "version": "0.1.0",
-  "description": "Cria figurinhas do WhatsApp com som a partir de imagem/vídeo e áudio",
-  "main": "figsom.js",
-  "license": "MIT",
-  "engines": { "node": ">=18" }
-}
+{"bin":{"figsom":"figsom.js"},"description":"Prepara figurinhas do WhatsApp com som: vídeo/foto + áudio viram WebP 512x512 + Ogg/Opus com vínculo EXIF (sound-sha256), nos limites do WhatsApp","engines":{"node":">=18"},"keywords":["whatsapp","sticker","figurinha","figurinha-com-som","sound-sticker","webp","opus","baileys","ffmpeg"],"license":"MIT","main":"figsom.js","name":"figsom","repository":{"type":"git","url":"https://github.com/luzestrelastarlight-source/figsom.git"},"scripts":{"test":"node --test"},"version":"0.1.0"}
